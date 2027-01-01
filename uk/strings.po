@@ -178,4 +178,4 @@ msgstr "Має стрілки й коліщатка,\nТа чомусь не ц�
 #. wilson-hint
 msgctxt "wilson-hint"
 msgid "A final survivor!\nWe're almost all done!\nA quick visit to all,\nAnd the season is won!"
-msgstr "A final survivor!\nWe're almost all done!\nA quick visit to all,\nAnd the season is won!"
+msgstr "Останній вцілілий —\nМи майже скінчили!\nУсіх понавідай —\nЩоб свято зустріли!"
